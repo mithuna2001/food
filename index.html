@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recipe Card</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Georgia, serif;
+}
+
+body{
+    background:linear-gradient(to right,#0f2027,#203a43,#2c5364);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.recipe-card{
+    width:550px;
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 15px 30px rgba(0,0,0,0.3);
+}
+
+.header{
+    background:#5a1445;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.header h1{
+    font-size:35px;
+    margin-bottom:5px;
+}
+
+.header p{
+    font-style:italic;
+    color:#dfe6e9;
+}
+
+.content{
+    padding:25px;
+}
+
+.section-title{
+    background:#522453;
+    color:white;
+    padding:10px;
+    border-radius:8px;
+    text-align:center;
+    margin-bottom:15px;
+    letter-spacing:2px;
+}
+
+.ingredients li{
+    list-style:none;
+    padding:10px;
+    margin-bottom:8px;
+    background:#f4f6f7;
+    border-left:5px solid #2c5364;
+    border-radius:5px;
+}
+
+.steps{
+    counter-reset:step;
+}
+
+.steps li{
+    list-style:none;
+    margin-bottom:12px;
+    padding:12px;
+    background:#f9f9f9;
+    border-radius:8px;
+}
+
+.steps li::before{
+    counter-increment:step;
+    content:counter(step);
+    background:#2c5364;
+    color:white;
+    width:28px;
+    height:28px;
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:50%;
+    margin-right:10px;
+}
+
+.tip{
+    margin-top:20px;
+    padding:15px;
+    background:#fff8e1;
+    border-left:6px solid #f39c12;
+    border-radius:8px;
+}
+
+.footer{
+    text-align:center;
+    padding:15px;
+    background:#f4f4f4;
+    color:#555;
+    font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<div class="recipe-card">
+
+    <div class="header">
+        <h1>🍹 Mango Milkshake</h1>
+        <p>Refreshing Summer Special Recipe</p>
+    </div>
+
+    <div class="content">
+
+        <div class="section-title">
+            INGREDIENTS
+        </div>
+
+        <ul class="ingredients">
+            <li>🥭 1 Ripe Mango</li>
+            <li>🥛 1 Cup Chilled Milk</li>
+            <li>🍨 2 Scoops Vanilla Ice Cream</li>
+            <li>🍯 1 tbsp Honey</li>
+            <li>🧊 Ice Cubes</li>
+        </ul>
+
+        <br>
+
+        <div class="section-title">
+            PREPARATION STEPS
+        </div>
+
+        <ol class="steps">
+            <li>Peel and chop the mango into small pieces.</li>
+            <li>Add mango, milk, and honey to a blender.</li>
+            <li>Add vanilla ice cream and ice cubes.</li>
+            <li>Blend until smooth and creamy.</li>
+            <li>Pour into a serving glass.</li>
+            <li>Garnish with mango slices and serve chilled.</li>
+        </ol>
+
+        <div class="tip">
+            ⭐ <b>Chef's Tip:</b> Use frozen mango pieces for an extra-thick and creamy milkshake.
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Fresh • Delicious • Homemade
+    </div>
+
+</div>
+
+</body>
+</html>
